@@ -14,6 +14,7 @@
    - get a unified view of the current state
    - first impression / feedback on our current state
    - define ~6 concrete next steps and tasks with (~4h of support / review included)
+   - define collaboration model (here on github) / (license of our work)?
 
 ### Timeline
  - finish 75% (6) tasks until 16.11.2018
