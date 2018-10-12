@@ -17,7 +17,7 @@
    - define ~6 concrete next steps (for us all) and tasks with (~4h of support / review included)
    - define XY homework tasks for Baloise
    - define collaboration model - proposal
-     - here on Github
+     - here on [Github](https://github.com/baloise/open-source)
      - license: CC-BY-SA 4.0 
 
 ### Timeline
