@@ -28,14 +28,14 @@
 high-level 
  - do it 1:1 like Zalando (MIT) for 1-3
    - define rules for Baloise members: https://opensource.zalando.com/docs
-   - establish "Open Source program": https://opensource.zalando.com/index.html#os-team
+   - establish "Open Source program" - #40: https://opensource.zalando.com/index.html#os-team
  - think about recommendations of TODO Group guides for 4-5
    - https://todogroup.org/guides/
 
 low-level
  - usage of OS: license ban(s)? - API management
  - contribute / champion
-   - CCLA handling
+   - C[CLA](https://github.com/baloise/open-source/issues/25) handling
      - for us participating with others?
      - for others participating with us?
    - default licenses 
