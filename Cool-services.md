@@ -10,5 +10,5 @@
 * [Board with sticky notes](http://scrumblr.ca/)
 
 
-
-TBD https://degooglisons-internet.org/fr/list/#all ( Framateam ... )
+[More](https://degooglisons-internet.org/en/list/)
+[Even more](https://chatons.org/)
