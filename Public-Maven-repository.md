@@ -1,5 +1,8 @@
 Pro / Cons of different options
 
+| :warning: Bintray is [discontinued](https://jfrog.com/blog/into-the-sunset-bintray-jcenter-gocenter-and-chartcenter/) by 1st of May 2021|
+| --- |
+
 |   | [JitPack](https://jitpack.io/) | [BinTray](https://bintray.com/bintray/jcenter) | [Github](https://docs.github.com/en/actions/guides/publishing-java-packages-with-maven#publishing-packages-to-github-packages) | [Central](https://search.maven.org/search?q=com.baloise) | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Zero Code                                     | 🟩 | 🟥 | 🟥 | 🟥 |
